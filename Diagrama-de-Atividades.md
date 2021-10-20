@@ -1,1 +1,1 @@
-https://github.com/mathcent/Modelagem-de-Software-Orientado-a-Objetos/blob/main/Diagrama%20de%20atividades.drawio.png?raw=true
+https://github.com/mathcent/Modelagem-de-Software-Orientado-a-Objetos/blob/main/Diagrama%20de%20atividades.drawio.png
